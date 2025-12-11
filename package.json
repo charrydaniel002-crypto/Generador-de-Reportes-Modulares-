@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "name": "reporte-ventas",
+  "version": "1.0.0",
+  "description": "Utilidad de consola para generar reporte de ventas",
+  "main": "report.js",
+  "scripts": {
+    "report": "node report.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
